@@ -29,4 +29,4 @@ alias ls='ls -lha --color=auto'
 alias grep='grep --color=auto'
 
 # PS1='[\t] \w\n> '
-PS1='\w > '
+PS1='\w> '
