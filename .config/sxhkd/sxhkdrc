@@ -5,9 +5,6 @@
 # terminal emulator
 super + Return
 	alacritty
-#
-#super + w
-#	sh $HOME/.config/bin/random_wallpaper.sh
 
 Print
     flameshot gui
